@@ -1,0 +1,7 @@
+# Build and dependency directories for the root project.
+/build/
+
+# Local CMake and IDE metadata.
+/CMakeCache.txt
+
+/reference
